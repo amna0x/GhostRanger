@@ -36,3 +36,9 @@ backend/models/*.pkl
 .claude/settings.local.json
 .agents/
 .kiro/
+
+# Test & Lint Caches
+.pytest_cache/
+.coverage
+htmlcov/
+.eslintcache
