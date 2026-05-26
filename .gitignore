@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Secrets — recursive so checkpoints / nested dirs never leak credentials
+.env
+**/.env
+**/*.env
+!**/.env.example
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/node_modules/.vite/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Logs
+*.log
+
+# Runtime artifacts
+live_watch/
+backend/models/*.pkl
+
+# Local snapshots — never commit historical copies of source
+.ghost-checkpoints/
+
+# Local-only configs
+.claude/settings.local.json
+.agents/
+.kiro/

@@ -1,0 +1,2 @@
+# GhostRanger 
+ 2ND PLACE WINNER– GOMAL DEVARENA 2026 (HOSTED BY AWS).- Led the AI & Detection team to build an insider-threat and SOC platform.- Engineered an adaptive trust-scoring engine using an Isolation Forest ML model to evaluate user behavior and correlate attack chains.- Processed real-time Windows telemetry with live WebSocket streaming and integrated grounded AI for plain-English incident reporting.

@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "Bash(python -c \"from backend.main import app; from backend.app_context import sim_controller; sim_controller.set_mode\\('Hybrid Mode'\\); print\\('mode:', sim_controller.mode, 'allows_synthetic:', sim_controller.allows_synthetic, 'is_hybrid:', sim_controller.is_hybrid_mode\\)\")",
+      "Bash(python -c \"from backend.main import app; print\\('boot ok'\\)\")",
+      "Bash(python -c \"from backend.main import app; print\\('backend boot ok'\\)\")",
+      "Bash(node d:/Projects/GhostRanger/.claude/skills/impeccable/scripts/load-context.mjs)",
+      "Bash(python3 -c ' *)",
+      "Bash(where python *)",
+      "Bash(python -V)",
+      "Bash(/c/Users/hp/AppData/Local/Programs/Python/Python314/python.exe -c ' *)",
+      "Bash(git rm *)",
+      "Bash(git checkout *)",
+      "Bash(awk '{print $1}')",
+      "Bash(mkdir -p docs/guides docs/assets docs/decks)",
+      "Bash(git mv *)",
+      "Bash(mv docs/architecture.png docs/assets/)",
+      "Bash(mv docs/*.docx docs/*.pptx docs/decks/)",
+      "Bash(rm -f INSTALLATION_AND_SETUP_GUIDE.docx)"
+    ]
+  }
+}

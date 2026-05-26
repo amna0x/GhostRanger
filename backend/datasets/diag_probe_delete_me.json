@@ -1,0 +1,20 @@
+{
+  "id": "diag_probe_delete_me",
+  "name": "diag_probe_delete_me",
+  "description": "diag",
+  "events": [
+    {
+      "event_id": "d1",
+      "timestamp": "2026-05-18T03:00:00",
+      "user_id": "diag_user",
+      "event_type": "login",
+      "feature_vector": {
+        "action_type": "login",
+        "hour_of_day": 3
+      }
+    }
+  ],
+  "users": [
+    "diag_user"
+  ]
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Caveman">
+  <rect width="256" height="256" rx="56" fill="#111827"/>
+  <path d="M62 160c12-50 42-82 82-82 30 0 50 18 50 46 0 48-44 76-100 76H72c-10 0-14-12-10-40Z" fill="#6B7280"/>
+  <path d="M82 139c12-30 32-46 58-46 18 0 30 10 30 26 0 31-31 49-70 49H87c-8 0-10-9-5-29Z" fill="#D1D5DB"/>
+  <circle cx="113" cy="123" r="8" fill="#111827"/>
+  <circle cx="153" cy="123" r="8" fill="#111827"/>
+  <path d="M112 151c15 10 30 10 45 0" fill="none" stroke="#111827" stroke-width="10" stroke-linecap="round"/>
+  <path d="M57 83l34 21M199 83l-34 21" stroke="#9CA3AF" stroke-width="14" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,1278 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* SWITCH-TO-OLD: original dark palette (Seasalt/Silver/Gray/Davy/Raisin/Night).
+   To restore, say "switch to old" and the block below replaces the active :root.
+:root {
+  color-scheme: dark;
+  --background: 220 10% 6%;
+  --foreground: 180 14% 98%;
+  --card: 300 1% 15%;
+  --card-foreground: 180 14% 98%;
+  --muted: 220 2% 32%;
+  --muted-foreground: 220 3% 78%;
+  --border: 220 2% 32%;
+  --input: 220 2% 32%;
+  --ring: 180 14% 98%;
+  --primary: 180 14% 98%;
+  --primary-foreground: 220 10% 6%;
+  --accent: 220 3% 78%;
+  --accent-foreground: 220 10% 6%;
+  --destructive: 352 78% 60%;
+  --destructive-foreground: 180 14% 98%;
+  --sky-300: 220 3% 78%;
+  --gray-300: 220 3% 78%;
+  --shell: hsl(220 10% 6%);
+  --obsidian: hsl(220 10% 6% / 0.9);
+  --panel: hsl(300 1% 15% / 0.68);
+  --line: hsl(220 2% 50% / 0.45);
+  --text: hsl(180 14% 98%);
+  --body-bg: hsl(220 10% 6%);
+  --chart-trust: 220 3% 78%;
+}
+*/
+
+/* ---------------------------------------------------------------------
+ * REVERT-DARK SNAPSHOT (codeword: "revert ghost dark")
+ * Restoring this block to active :root restores the pre-tune dark palette.
+ * Layout and light-mode tokens stay as-is.
+:root {
+  color-scheme: dark;
+  --background: 252 11% 9%;
+  --foreground: 0 0% 98%;
+  --card: 240 5% 11%;
+  --card-foreground: 0 0% 98%;
+  --muted: 0 0% 15%;
+  --muted-foreground: 0 0% 53%;
+  --border: 0 0% 15%;
+  --input: 0 0% 15%;
+  --ring: 25 92% 51%;
+  --primary: 25 92% 51%;
+  --primary-foreground: 0 0% 98%;
+  --accent: 25 92% 51%;
+  --accent-foreground: 0 0% 98%;
+  --destructive: 352 78% 60%;
+  --destructive-foreground: 0 0% 98%;
+  --sky-300: 25 92% 51%;
+  --gray-300: 0 0% 53%;
+  --shell: hsl(252 11% 9%);
+  --obsidian: hsl(252 11% 9% / 0.9);
+  --panel: hsl(240 5% 11% / 0.7);
+  --line: hsl(0 0% 35% / 0.45);
+  --text: hsl(0 0% 98%);
+  --body-bg: hsl(252 11% 9%);
+  --chart-trust: 25 92% 51%;
+  --trust-idle: 25 92% 51%;
+}
+ * --- END REVERT-DARK SNAPSHOT --------------------------------------- */
+
+:root {
+  color-scheme: dark;
+  /* Sunset-dune palette: pure neutral charcoal slopes + a single hot orange
+     sun. Background loses the purple/blue cast and slides to flat graphite;
+     the Liquid Lava accent stays the only saturated color. */
+  --background: 0 0% 3%;            /* Near-black — dune shadow */
+  --foreground: 0 0% 98%;           /* Snow */
+  --card: 0 0% 6%;                  /* Graphite — lifted slope */
+  --card-foreground: 0 0% 98%;
+  --muted: 0 0% 11%;                /* Slate */
+  --muted-foreground: 30 8% 62%;    /* Warm dust */
+  --border: 0 0% 13%;
+  --input: 0 0% 13%;
+  --ring: 22 95% 53%;               /* Sun orange */
+  --primary: 22 95% 53%;            /* Sun orange */
+  --primary-foreground: 0 0% 98%;
+  --accent: 22 95% 53%;
+  --accent-foreground: 0 0% 98%;
+  --destructive: 352 78% 60%;
+  --destructive-foreground: 0 0% 98%;
+  --sky-300: 22 95% 53%;
+  --gray-300: 30 8% 62%;
+  --shell: hsl(0 0% 3%);
+  --obsidian: hsl(0 0% 3% / 0.92);
+  --panel: hsl(0 0% 6% / 0.72);
+  --line: hsl(0 0% 28% / 0.5);
+  --text: hsl(0 0% 98%);
+  --body-bg: hsl(0 0% 3%);
+
+  --chart-trust: 22 95% 53%;
+  /* Trust gauge color when the simulation is idle / awaiting activity. */
+  --trust-idle: 22 95% 53%;         /* Sun orange */
+}
+
+/* ---------------------------------------------------------------------
+ * REVERT-LIGHT SNAPSHOT v2 (codeword: "revert ghost light wheat")
+ * Jenny Henderson "Wheat / Onyx / Oceanic / Nectarine" palette preserved.
+ * Swap this block back into the active :root[data-theme='light'] to restore.
+:root[data-theme='light'] {
+  color-scheme: light;
+  --background: 36 100% 96%;
+  --foreground: 200 49% 8%;
+  --card: 36 100% 98%;
+  --card-foreground: 200 49% 8%;
+  --muted: 30 70% 90%;
+  --muted-foreground: 200 35% 22%;
+  --border: 200 25% 72%;
+  --input: 200 25% 72%;
+  --ring: 187 100% 14%;
+  --primary: 187 100% 14%;
+  --primary-foreground: 36 100% 97%;
+  --accent: 30 100% 73%;
+  --accent-foreground: 200 49% 8%;
+  --destructive: 352 72% 42%;
+  --destructive-foreground: 36 100% 97%;
+  --sky-300: 187 100% 14%;
+  --gray-300: 200 35% 22%;
+  --shell: hsl(36 100% 96%);
+  --obsidian: hsl(36 100% 96% / 0.94);
+  --panel: hsl(36 100% 98% / 0.92);
+  --line: hsl(200 25% 55% / 0.42);
+  --text: hsl(200 49% 8%);
+  --body-bg: hsl(36 100% 96%);
+  --chart-trust: 187 100% 14%;
+  --trust-idle: 30 90% 55%;
+}
+ * --- END REVERT-LIGHT SNAPSHOT v2 ------------------------------------ */
+
+/* ---------------------------------------------------------------------
+ * REVERT-LIGHT SNAPSHOT v1 (codeword: "revert ghost light")
+ * Original Champagne / Honey-Garlic cream palette.
+:root[data-theme='light'] {
+  color-scheme: light;
+  --background: 36 60% 90%;
+  --foreground: 10 55% 13%;
+  --card: 36 60% 94%;
+  --card-foreground: 10 55% 13%;
+  --muted: 31 45% 78%;
+  --muted-foreground: 14 60% 20%;
+  --border: 31 35% 60%;
+  --input: 31 35% 60%;
+  --ring: 22 63% 32%;
+  --primary: 22 63% 32%;
+  --primary-foreground: 36 60% 95%;
+  --accent: 31 58% 45%;
+  --accent-foreground: 36 60% 95%;
+  --destructive: 352 72% 42%;
+  --destructive-foreground: 36 60% 95%;
+  --sky-300: 22 63% 32%;
+  --gray-300: 14 60% 20%;
+  --shell: hsl(36 60% 90%);
+  --obsidian: hsl(36 60% 90% / 0.94);
+  --panel: hsl(36 60% 96% / 0.88);
+  --line: hsl(31 30% 50% / 0.45);
+  --text: hsl(10 55% 13%);
+  --body-bg: hsl(36 60% 90%);
+  --chart-trust: 22 63% 32%;
+  --trust-idle: 10 55% 13%;
+}
+ * --- END REVERT-LIGHT SNAPSHOT v1 ------------------------------------ */
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  /* Henderson palette: Wheat body, Onyx text, Oceanic deep accent,
+     Nectarine primary. Sidebar stays light shaded (off-Wheat) so the cream
+     stays the protagonist; Oceanic is reserved for chrome, borders, and
+     icons; Nectarine carries CTAs and the trust ring. */
+  --background: 36 100% 96%;       /* Wheat #FFF6E9 */
+  --foreground: 203 51% 8%;        /* Onyx #0A171D */
+  --card: 36 100% 99%;             /* Near-white wheat card */
+  --card-foreground: 203 51% 8%;
+  --muted: 36 60% 91%;             /* Deeper wheat */
+  --muted-foreground: 187 35% 22%; /* Oceanic-muted text */
+  --border: 187 25% 70%;           /* Oceanic-edged border */
+  --input: 187 25% 70%;
+  --ring: 30 100% 65%;             /* Nectarine ring */
+  --primary: 30 100% 73%;          /* Nectarine #FFBD76 */
+  --primary-foreground: 203 51% 8%;
+  --accent: 187 100% 14%;          /* Oceanic #003F47 */
+  --accent-foreground: 36 100% 96%;
+  --destructive: 352 72% 42%;
+  --destructive-foreground: 36 100% 96%;
+  --sky-300: 187 100% 14%;
+  --gray-300: 187 35% 22%;
+  --shell: hsl(36 100% 96%);
+  --obsidian: hsl(36 100% 96% / 0.94);
+  --panel: hsl(36 100% 99% / 0.96);
+  --line: hsl(187 25% 55% / 0.32);
+  --text: hsl(203 51% 8%);
+  --body-bg: hsl(36 100% 96%);
+
+  --chart-trust: 187 100% 14%;     /* Oceanic chart line */
+  --trust-idle: 187 100% 14%;      /* Oceanic idle */
+
+  /* Sidebar stays in the light range: a softly muted wheat that reads as a
+     distinct surface from the main wheat pane without going dark. */
+  --sidebar-bg: 36 60% 91%;        /* Light wheat-cream */
+  --sidebar-fg: 203 51% 8%;        /* Onyx text */
+  --sidebar-muted: 187 25% 32%;    /* Oceanic-muted */
+}
+
+/* Forest-sage sidebar override + selected-tab merge with main pane.
+   Targets the existing sidebar markup (no layout changes — pure paint
+   over the current Tailwind classes). */
+:root[data-theme='light'] aside.bg-background\/92 {
+  background-color: hsl(var(--sidebar-bg)) !important;
+  color: hsl(var(--sidebar-fg));
+  border-right-color: hsl(187 25% 55% / 0.18);
+  box-shadow: 4px 0 24px hsl(187 60% 14% / 0.05);
+}
+:root[data-theme='light'] aside.bg-background\/92 .text-muted-foreground {
+  color: hsl(var(--sidebar-muted));
+}
+:root[data-theme='light'] aside.bg-background\/92 .text-foreground {
+  color: hsl(var(--sidebar-fg));
+}
+:root[data-theme='light'] aside.bg-background\/92 .bg-card\/40,
+:root[data-theme='light'] aside.bg-background\/92 .bg-card\/70 {
+  background-color: hsl(var(--sidebar-bg) / 0.55);
+}
+:root[data-theme='light'] aside.bg-background\/92 .border-border\/60,
+:root[data-theme='light'] aside.bg-background\/92 .border-border\/50,
+:root[data-theme='light'] aside.bg-background\/92 .border-border\/80 {
+  border-color: hsl(var(--sidebar-fg) / 0.18);
+}
+
+/* Active sidebar item merges with the main cream pane: cream bg, dark
+   onyx text, rounded only on the left so the right edge bleeds straight
+   into the main area. shadow-neon is the existing marker for "active". */
+:root[data-theme='light'] aside.bg-background\/92 button.shadow-neon {
+  background-color: hsl(var(--background)) !important;
+  color: hsl(var(--foreground)) !important;
+  border-color: transparent !important;
+  border-top-right-radius: 0 !important;
+  border-bottom-right-radius: 0 !important;
+  margin-right: -0.75rem;
+  padding-right: 1.25rem;
+  box-shadow: none;
+}
+:root[data-theme='light'] aside.bg-background\/92 button.shadow-neon::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: -0.5rem;
+  bottom: 0;
+  width: 0.5rem;
+  background-color: hsl(var(--background));
+  pointer-events: none;
+}
+
+/* ---------------------------------------------------------------------
+ * Light-mode readability overrides for severity-tinted text. Tailwind
+ * brand classes like `text-emerald-700 bg-emerald-500/10` sit on a cream
+ * surface and disappear visually. Force the darker 800/900 ramp under
+ * the light theme so SOC labels are legible. Dark-mode (.dark:...) wins
+ * automatically when data-theme!='light' because these selectors only
+ * match in light mode.
+ * --------------------------------------------------------------------- */
+:root[data-theme='light'] .text-emerald-700 { color: rgb(6 78 59); }    /* emerald-900 */
+:root[data-theme='light'] .text-emerald-600 { color: rgb(6 78 59); }
+:root[data-theme='light'] .text-emerald-300,
+:root[data-theme='light'] .text-emerald-200,
+:root[data-theme='light'] .text-emerald-100 { color: rgb(6 78 59); }
+:root[data-theme='light'] .text-amber-700  { color: rgb(120 53 15); }   /* amber-900 */
+:root[data-theme='light'] .text-amber-600  { color: rgb(120 53 15); }
+:root[data-theme='light'] .text-amber-300,
+:root[data-theme='light'] .text-amber-200,
+:root[data-theme='light'] .text-amber-100 { color: rgb(120 53 15); }
+:root[data-theme='light'] .text-rose-700   { color: rgb(136 19 55); }   /* rose-900 */
+:root[data-theme='light'] .text-rose-300,
+:root[data-theme='light'] .text-rose-200,
+:root[data-theme='light'] .text-rose-100 { color: rgb(136 19 55); }
+:root[data-theme='light'] .text-cyan-700   { color: rgb(22 78 99); }    /* cyan-900 */
+:root[data-theme='light'] .text-cyan-300,
+:root[data-theme='light'] .text-cyan-200,
+:root[data-theme='light'] .text-cyan-100 { color: rgb(22 78 99); }
+:root[data-theme='light'] .text-orange-700 { color: rgb(124 45 18); }   /* orange-900 */
+:root[data-theme='light'] .text-orange-300,
+:root[data-theme='light'] .text-orange-200,
+:root[data-theme='light'] .text-orange-100 { color: rgb(124 45 18); }
+/* Tinted background washes are too pale on cream — lift them. */
+:root[data-theme='light'] .bg-emerald-500\/10 { background-color: rgb(16 185 129 / 0.22); }
+:root[data-theme='light'] .bg-amber-500\/10   { background-color: rgb(245 158 11 / 0.22); }
+:root[data-theme='light'] .bg-rose-500\/10    { background-color: rgb(244 63 94 / 0.22); }
+:root[data-theme='light'] .bg-rose-500\/20    { background-color: rgb(244 63 94 / 0.30); }
+:root[data-theme='light'] .bg-rose-500\/25    { background-color: rgb(244 63 94 / 0.34); }
+:root[data-theme='light'] .hover\:bg-rose-500\/30:hover { background-color: rgb(244 63 94 / 0.42); }
+:root[data-theme='light'] .hover\:bg-rose-500\/35:hover { background-color: rgb(244 63 94 / 0.46); }
+:root[data-theme='light'] .bg-cyan-500\/10    { background-color: rgb(6 182 212 / 0.22); }
+:root[data-theme='light'] .bg-orange-500\/10  { background-color: rgb(249 115 22 / 0.22); }
+:root[data-theme='light'] .bg-destructive\/10 { background-color: hsl(var(--destructive) / 0.18); }
+/* Borders on the same tints, brighter for stronger separation on cream. */
+:root[data-theme='light'] .border-emerald-500\/30 { border-color: rgb(16 185 129 / 0.55); }
+:root[data-theme='light'] .border-emerald-500\/35 { border-color: rgb(16 185 129 / 0.6); }
+:root[data-theme='light'] .border-amber-500\/30   { border-color: rgb(245 158 11 / 0.55); }
+:root[data-theme='light'] .border-amber-500\/35   { border-color: rgb(245 158 11 / 0.6); }
+:root[data-theme='light'] .border-amber-500\/40   { border-color: rgb(245 158 11 / 0.7); }
+:root[data-theme='light'] .border-rose-500\/30    { border-color: rgb(244 63 94 / 0.55); }
+:root[data-theme='light'] .border-cyan-500\/30    { border-color: rgb(6 182 212 / 0.55); }
+:root[data-theme='light'] .border-orange-500\/30  { border-color: rgb(249 115 22 / 0.55); }
+:root[data-theme='light'] .border-orange-500\/40  { border-color: rgb(249 115 22 / 0.7); }
+/* Muted foreground used for tiny uppercase labels — push contrast on cream. */
+:root[data-theme='light'] .text-muted-foreground { color: hsl(14 60% 20%); }
+:root[data-theme='light'] .text-foreground\/80,
+:root[data-theme='light'] .text-foreground\/85,
+:root[data-theme='light'] .text-foreground\/90 { color: hsl(var(--foreground)); }
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  overflow-x: clip;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+body {
+  margin: 0;
+  background: var(--body-bg);
+  color: var(--text);
+  font-family: Inter, ui-sans-serif, system-ui, "Segoe UI Variable", "Segoe UI", sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.font-display {
+  font-family: Inter, ui-sans-serif, system-ui, "Segoe UI Variable", "Segoe UI", sans-serif;
+  letter-spacing: -0.02em;
+}
+
+/* Typographic polish: balance multi-line headings, prevent body orphans. */
+h1, h2, h3, h4, .font-display {
+  text-wrap: balance;
+}
+p, li, blockquote, dd {
+  text-wrap: pretty;
+}
+
+/* Fixed grain overlay — breaks digital flatness. Neutral luminance noise,
+   no hue, pointer-events none, sits above body bg below content. */
+.app-grain {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.035;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+@media (prefers-reduced-motion: reduce) {
+  .app-grain { opacity: 0.025; }
+}
+
+/* Skeleton loaders — shape-matched placeholders using theme tokens (no
+   hardcoded color, so they track light/dark automatically). */
+.skeleton {
+  position: relative;
+  overflow: hidden;
+  background: hsl(var(--muted) / 0.55);
+  border-radius: 0.75rem;
+}
+.skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    hsl(var(--foreground) / 0.06),
+    transparent
+  );
+  animation: skeleton-sheen 1.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+@keyframes skeleton-sheen {
+  100% { transform: translateX(100%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .skeleton::after { animation: none; }
+}
+
+.app-grid {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(hsl(var(--foreground) / 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, hsl(var(--foreground) / 0.04) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: linear-gradient(to bottom, hsl(var(--background) / 0.75), transparent 88%);
+}
+
+:root[data-theme='light'] .app-grid {
+  background-image:
+    linear-gradient(hsl(var(--foreground) / 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, hsl(var(--foreground) / 0.05) 1px, transparent 1px);
+  mask-image: linear-gradient(to bottom, hsl(var(--background) / 0.82), transparent 88%);
+}
+
+.panel {
+  position: relative;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  border-radius: 2rem;
+  padding: 1.5rem;
+  box-shadow: 0 18px 70px hsl(220 18% 2% / 0.55);
+}
+
+.panel-tight {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  border-radius: 1.7rem;
+  padding: 1.2rem;
+  box-shadow: 0 14px 38px hsl(220 18% 2% / 0.5);
+}
+
+:root[data-theme='light'] .panel,
+:root[data-theme='light'] .panel-tight {
+  background:
+    linear-gradient(135deg, hsl(36 100% 99% / 0.96), hsl(36 60% 92% / 0.92)),
+    var(--panel);
+  border-color: hsl(187 35% 55% / 0.22);
+  box-shadow:
+    0 22px 60px hsl(187 60% 14% / 0.10),
+    0 0 50px hsl(30 100% 73% / 0.18),
+    0 2px 0 hsl(36 100% 99% / 0.9) inset;
+}
+
+:root[data-theme='light'] body {
+  /* Light-mode bloom: Nectarine top-right + Oceanic bottom-left. Stronger
+     warm haze top-right to anchor the eye toward the primary CTA region. */
+  background:
+    radial-gradient(1300px 650px at 85% -8%, hsl(30 100% 73% / 0.42), transparent 60%),
+    radial-gradient(1000px 520px at -10% 105%, hsl(187 100% 22% / 0.16), transparent 62%),
+    var(--body-bg);
+}
+
+:root[data-theme='light'] .primary-button {
+  background: linear-gradient(180deg, hsl(30 100% 73%), hsl(30 100% 64%));
+  color: hsl(203 51% 8%);
+  border-color: hsl(30 100% 55%);
+  box-shadow:
+    0 6px 22px hsl(30 100% 60% / 0.40),
+    0 0 36px hsl(30 100% 73% / 0.30),
+    inset 0 1px 0 hsl(36 100% 99% / 0.6);
+}
+:root[data-theme='light'] .primary-button:hover:not(:disabled) {
+  box-shadow:
+    0 10px 32px hsl(30 100% 60% / 0.50),
+    0 0 48px hsl(30 100% 73% / 0.45),
+    inset 0 1px 0 hsl(36 100% 99% / 0.7);
+}
+
+.primary-button,
+.secondary-button,
+.top-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  border-radius: 999px;
+  padding: 0.8rem 1.2rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: 180ms ease;
+  white-space: nowrap;
+}
+
+/* Dark-mode default: brand orange fill with snow text. Light mode keeps
+   the Honey-Garlic gradient (override block lower in this file). */
+.primary-button {
+  border: 1px solid hsl(var(--primary) / 0.55);
+  background: hsl(var(--primary));
+  color: hsl(0 0% 100%);
+  box-shadow: 0 6px 18px hsl(var(--primary) / 0.28);
+}
+
+.primary-button:hover:not(:disabled),
+.top-link:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 0 0 1px hsl(var(--primary) / 0.45), 0 18px 60px hsl(var(--primary) / 0.32);
+}
+
+.secondary-button,
+.top-link {
+  border: 1px solid hsl(var(--border) / 0.6);
+  background: hsl(var(--foreground) / 0.04);
+  color: hsl(var(--foreground));
+}
+
+.secondary-button:hover:not(:disabled),
+.top-link:hover {
+  background: hsl(var(--foreground) / 0.08);
+}
+
+:root[data-theme='light'] .secondary-button,
+:root[data-theme='light'] .top-link {
+  border: 1px solid hsl(var(--border) / 0.8);
+  background: hsl(var(--foreground) / 0.04);
+  color: hsl(var(--foreground));
+}
+
+:root[data-theme='light'] .secondary-button:hover:not(:disabled),
+:root[data-theme='light'] .top-link:hover {
+  background: hsl(var(--foreground) / 0.08);
+}
+
+:root[data-theme='light'] .primary-button {
+  border: 1px solid hsl(var(--foreground) / 0.18);
+  background: hsl(var(--foreground));
+  color: hsl(var(--background));
+}
+
+.primary-button:disabled,
+.secondary-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+  transform: none;
+  box-shadow: none;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--border) / 0.6);
+  border-radius: 999px;
+}
+
+/* ===== Luma spin loader ===== */
+@keyframes loaderAnim {
+  0%    { inset: 0 35px 35px 0; }
+  12.5% { inset: 0 35px 0 0; }
+  25%   { inset: 35px 35px 0 0; }
+  37.5% { inset: 35px 0 0 0; }
+  50%   { inset: 35px 0 0 35px; }
+  62.5% { inset: 0 0 0 35px; }
+  75%   { inset: 0 0 35px 35px; }
+  87.5% { inset: 0 0 35px 0; }
+  100%  { inset: 0 35px 35px 0; }
+}
+.luma-spin-span {
+  position: absolute;
+  border-radius: 50px;
+  box-shadow: inset 0 0 0 3px hsl(var(--foreground));
+}
+.luma-spin-anim {
+  animation: loaderAnim 2.5s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+.luma-spin-delay {
+  animation-delay: -1.25s;
+}
+
+/* ===== Loading screen ===== */
+@keyframes ghost-scan {
+  0% { transform: translateX(-100%); }
+  60% { transform: translateX(100%); }
+  100% { transform: translateX(100%); }
+}
+@keyframes ghost-breathe {
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 1; }
+}
+.route-fallback {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  background: var(--body-bg);
+  color: var(--text);
+  overflow: hidden;
+}
+.route-fallback::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 30%, hsl(var(--primary) / 0.08), transparent 55%);
+  pointer-events: none;
+}
+.route-fallback-inner {
+  position: relative;
+  text-align: center;
+  padding: 2.25rem 2.5rem;
+  border: 1px solid hsl(var(--border) / 0.6);
+  border-radius: 1.75rem;
+  background: hsl(var(--card) / 0.7);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 28px 80px hsl(220 20% 2% / 0.55);
+  min-width: min(420px, 80vw);
+}
+.route-fallback-eyebrow {
+  font-size: 0.6875rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: hsl(var(--muted-foreground));
+  font-family: ui-monospace, "Geist Mono", monospace;
+}
+.route-fallback-label {
+  margin-top: 0.6rem;
+  font-size: 1.375rem;
+  letter-spacing: -0.01em;
+  color: hsl(var(--foreground));
+  animation: ghost-breathe 2.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+.route-fallback-bar {
+  position: relative;
+  margin-top: 1.6rem;
+  height: 2px;
+  width: 100%;
+  border-radius: 999px;
+  background: hsl(var(--foreground) / 0.06);
+  overflow: hidden;
+}
+.route-fallback-bar::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 40%;
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    hsl(var(--primary) / 0.85) 50%,
+    transparent 100%
+  );
+  animation: ghost-scan 1.6s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+.route-fallback-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(hsl(var(--foreground) / 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, hsl(var(--foreground) / 0.04) 1px, transparent 1px);
+  background-size: 88px 88px;
+  mask-image: radial-gradient(circle at center, hsl(0 0% 0% / 0.85), transparent 70%);
+  pointer-events: none;
+}
+
+/* ===== Ghost AI Assistant ===== */
+/* Theme-aware via CSS vars. Orange accent only on FAB pulse, send button,
+   tone-toggle thumb, and user bubble. Everything else uses tinted neutrals. */
+
+.gr-fab {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 9999px;
+  border: 1px solid hsl(var(--border));
+  background: hsl(var(--card));
+  color: hsl(var(--foreground));
+  box-shadow:
+    0 12px 36px hsl(220 20% 2% / 0.5),
+    inset 0 1px 0 hsl(var(--foreground) / 0.04);
+  cursor: pointer;
+  transition: transform 160ms cubic-bezier(0.23, 1, 0.32, 1),
+              box-shadow 220ms ease,
+              border-color 220ms ease;
+}
+.gr-fab:active { transform: scale(0.97) translateY(-1px); }
+.gr-fab-open {
+  border-color: hsl(var(--primary) / 0.45);
+  background: hsl(var(--card));
+}
+.gr-fab-pulse {
+  position: absolute;
+  inset: -3px;
+  border-radius: 9999px;
+  background: radial-gradient(circle, hsl(var(--primary) / 0.18), transparent 65%);
+  opacity: 0.55;
+  pointer-events: none;
+  animation: gr-breathe 3.2s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+.gr-fab-dot {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 9px;
+  height: 9px;
+  border-radius: 9999px;
+  background: hsl(var(--primary));
+  box-shadow: 0 0 0 2px hsl(var(--card)), 0 0 10px hsl(var(--primary) / 0.7);
+}
+@keyframes gr-breathe {
+  0%, 100% { opacity: 0.35; transform: scale(1); }
+  50%      { opacity: 0.7;  transform: scale(1.06); }
+}
+
+.gr-panel {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 5.75rem;
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  width: calc(100vw - 2.5rem);
+  max-width: 440px;
+  height: min(680px, calc(100vh - 7rem));
+  border-radius: 1.5rem;
+  border: 1px solid hsl(var(--border));
+  background: hsl(var(--card));
+  color: hsl(var(--foreground));
+  box-shadow:
+    0 24px 80px hsl(220 20% 2% / 0.65),
+    0 0 0 1px hsl(var(--foreground) / 0.03);
+  overflow: hidden;
+  will-change: transform, opacity;
+}
+:root[data-theme='light'] .gr-panel {
+  box-shadow:
+    0 24px 64px hsl(220 30% 20% / 0.18),
+    0 0 0 1px hsl(var(--foreground) / 0.04);
+}
+
+.gr-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.9rem 1rem;
+  border-bottom: 1px solid hsl(var(--border));
+}
+.gr-head-left { display: flex; align-items: center; gap: 0.7rem; min-width: 0; }
+.gr-avatar {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 0.85rem;
+  border: 1px solid hsl(var(--border));
+  background: hsl(var(--muted) / 0.5);
+  color: hsl(var(--primary));
+  flex-shrink: 0;
+}
+.gr-avatar::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: 0.9rem;
+  background: linear-gradient(140deg, hsl(var(--primary) / 0.18), transparent 60%);
+  pointer-events: none;
+}
+.gr-head-text { min-width: 0; }
+.gr-title {
+  margin: 0;
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: hsl(var(--foreground));
+  font-family: inherit;
+}
+.gr-sub {
+  margin: 0.1rem 0 0 0;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.7rem;
+  color: hsl(var(--muted-foreground));
+  text-transform: lowercase;
+  letter-spacing: 0.02em;
+}
+.gr-status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 9999px;
+  flex-shrink: 0;
+  transition: background 200ms ease, box-shadow 200ms ease;
+}
+.gr-status-dot.is-on  { background: hsl(var(--primary)); box-shadow: 0 0 8px hsl(var(--primary) / 0.6); }
+.gr-status-dot.is-off { background: hsl(var(--muted-foreground) / 0.6); }
+
+.gr-head-actions { display: flex; gap: 0.25rem; flex-shrink: 0; }
+.gr-icon-btn {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.6rem;
+  border: 1px solid transparent;
+  background: transparent;
+  color: hsl(var(--muted-foreground));
+  cursor: pointer;
+  transition: background 160ms ease, color 160ms ease, transform 120ms ease-out;
+}
+.gr-icon-btn:hover:not(:disabled) {
+  background: hsl(var(--muted) / 0.5);
+  color: hsl(var(--foreground));
+}
+.gr-icon-btn:active:not(:disabled) { transform: scale(0.94); }
+.gr-icon-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+.gr-icon-btn:focus-visible {
+  outline: 2px solid hsl(var(--primary) / 0.6);
+  outline-offset: 2px;
+}
+
+.gr-tone {
+  position: relative;
+  display: flex;
+  margin: 0.65rem 1rem 0;
+  padding: 0.2rem;
+  border-radius: 9999px;
+  background: hsl(var(--muted) / 0.45);
+  border: 1px solid hsl(var(--border));
+}
+.gr-tone-btn {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  padding: 0.38rem 0.6rem;
+  border: 0;
+  background: transparent;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: hsl(var(--muted-foreground));
+  cursor: pointer;
+  border-radius: 9999px;
+  transition: color 180ms ease;
+}
+.gr-tone-btn.is-active { color: hsl(var(--primary-foreground)); }
+.gr-tone-thumb {
+  position: absolute;
+  z-index: 0;
+  top: 0.2rem;
+  bottom: 0.2rem;
+  left: 0.2rem;
+  width: calc(50% - 0.2rem);
+  border-radius: 9999px;
+  background: hsl(var(--primary));
+  box-shadow: 0 4px 14px hsl(var(--primary) / 0.35);
+  transition: transform 240ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+.gr-tone-thumb.is-right { transform: translateX(100%); }
+
+.gr-banner {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0.55rem 1rem 0;
+  padding: 0.45rem 0.7rem;
+  border-radius: 0.65rem;
+  border: 1px solid hsl(var(--destructive) / 0.35);
+  background: hsl(var(--destructive) / 0.08);
+  color: hsl(var(--destructive));
+  font-size: 0.7rem;
+}
+
+.gr-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 0.85rem 1rem 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  scrollbar-gutter: stable;
+}
+
+/* Empty state ------------------------------------------------------- */
+.gr-empty {
+  margin: auto 0;
+  padding: 1rem 0.5rem 1.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.65rem;
+}
+.gr-empty-mark {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 3.25rem;
+  height: 3.25rem;
+  border-radius: 1.1rem;
+  border: 1px solid hsl(var(--border));
+  background: hsl(var(--muted) / 0.4);
+  color: hsl(var(--primary));
+}
+.gr-empty-mark::before {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  border-radius: 1.4rem;
+  background: radial-gradient(circle, hsl(var(--primary) / 0.18), transparent 70%);
+  pointer-events: none;
+}
+.gr-empty-title {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: hsl(var(--foreground));
+}
+.gr-empty-sub {
+  margin: 0;
+  max-width: 28ch;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: hsl(var(--muted-foreground));
+}
+.gr-empty-grid {
+  margin-top: 0.7rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.4rem;
+  width: 100%;
+}
+.gr-suggest {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.55rem 0.65rem;
+  border-radius: 0.7rem;
+  border: 1px solid hsl(var(--border));
+  background: hsl(var(--muted) / 0.3);
+  color: hsl(var(--foreground));
+  font-size: 0.72rem;
+  text-align: left;
+  line-height: 1.3;
+  cursor: pointer;
+  transition: background 180ms ease, border-color 180ms ease, transform 120ms ease-out;
+}
+.gr-suggest:hover:not(:disabled) {
+  background: hsl(var(--muted) / 0.55);
+  border-color: hsl(var(--primary) / 0.45);
+}
+.gr-suggest:active:not(:disabled) { transform: scale(0.97); }
+.gr-suggest:disabled { opacity: 0.5; cursor: not-allowed; }
+.gr-suggest svg { color: hsl(var(--primary)); flex-shrink: 0; }
+
+/* Bubbles ----------------------------------------------------------- */
+.gr-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.45rem;
+  will-change: transform, opacity;
+}
+.gr-row-user { justify-content: flex-end; }
+.gr-row-assistant { justify-content: flex-start; }
+.gr-bubble-avatar {
+  display: grid;
+  place-items: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 9999px;
+  border: 1px solid hsl(var(--border));
+  background: hsl(var(--muted) / 0.5);
+  color: hsl(var(--primary));
+  flex-shrink: 0;
+}
+.gr-bubble {
+  max-width: 82%;
+  padding: 0.6rem 0.85rem;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+.gr-bubble-user {
+  background: hsl(var(--primary));
+  color: hsl(var(--primary-foreground));
+  border-radius: 1.1rem 1.1rem 0.4rem 1.1rem;
+}
+.gr-bubble-assistant {
+  background: hsl(var(--muted) / 0.55);
+  color: hsl(var(--foreground));
+  border: 1px solid hsl(var(--border));
+  border-radius: 1.1rem 1.1rem 1.1rem 0.4rem;
+}
+.gr-caret {
+  display: inline-block;
+  width: 1px;
+  margin-left: 1px;
+  animation: gr-caret 0.9s steps(1) infinite;
+  color: hsl(var(--primary));
+}
+@keyframes gr-caret { 50% { opacity: 0; } }
+
+.gr-typing {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 0;
+}
+.gr-typing span {
+  width: 6px;
+  height: 6px;
+  border-radius: 9999px;
+  background: hsl(var(--muted-foreground));
+  opacity: 0.4;
+  animation: gr-bounce 1.1s ease-in-out infinite;
+}
+.gr-typing span:nth-child(2) { animation-delay: 0.12s; }
+.gr-typing span:nth-child(3) { animation-delay: 0.24s; }
+@keyframes gr-bounce {
+  0%, 80%, 100% { transform: translateY(0);    opacity: 0.4; }
+  40%           { transform: translateY(-3px); opacity: 1;   }
+}
+
+/* Input ------------------------------------------------------------- */
+.gr-input {
+  display: flex;
+  gap: 0.45rem;
+  padding: 0.7rem 0.85rem 0.95rem;
+  border-top: 1px solid hsl(var(--border));
+  background: hsl(var(--card));
+}
+.gr-input-field {
+  flex: 1;
+  min-width: 0;
+  padding: 0.6rem 0.9rem;
+  border-radius: 9999px;
+  border: 1px solid hsl(var(--border));
+  background: hsl(var(--muted) / 0.35);
+  color: hsl(var(--foreground));
+  font-size: 0.85rem;
+  font-family: inherit;
+  transition: border-color 180ms ease, background 180ms ease;
+}
+.gr-input-field::placeholder { color: hsl(var(--muted-foreground)); }
+.gr-input-field:focus {
+  outline: none;
+  border-color: hsl(var(--primary) / 0.55);
+  background: hsl(var(--muted) / 0.55);
+}
+.gr-input-field:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.gr-send {
+  display: grid;
+  place-items: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 9999px;
+  border: 0;
+  background: hsl(var(--primary));
+  color: hsl(var(--primary-foreground));
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: transform 140ms cubic-bezier(0.23, 1, 0.32, 1),
+              box-shadow 180ms ease,
+              background 180ms ease;
+  box-shadow: 0 6px 20px hsl(var(--primary) / 0.35);
+}
+.gr-send:hover:not(:disabled) { box-shadow: 0 8px 28px hsl(var(--primary) / 0.5); }
+.gr-send:active:not(:disabled) { transform: scale(0.93); }
+.gr-send:disabled {
+  background: hsl(var(--muted));
+  color: hsl(var(--muted-foreground));
+  box-shadow: none;
+  cursor: not-allowed;
+}
+.gr-send:focus-visible {
+  outline: 2px solid hsl(var(--primary));
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gr-fab-pulse,
+  .gr-typing span,
+  .gr-caret { animation: none; }
+  .gr-tone-thumb,
+  .gr-fab,
+  .gr-send,
+  .gr-suggest,
+  .gr-icon-btn { transition: none; }
+}
+
+/* =====================================================================
+ * NEUMORPHIC SHADOW TOKENS  (feature 7 — recipe from the soft-UI board)
+ * Drop:  blur 50 / offset 28 / 16% #0D2750  +  blur 45 / offset -23 / #fff
+ * Inner: blur 43 / offset -31 / 64% #fff     +  blur 48 / offset 26 / 16% #0D2750
+ * #0D2750 ≈ hsl(218 65% 10%). Scaled down for control-sized elements.
+ * ===================================================================== */
+:root {
+  --neu-dark: 218 65% 10%;
+  --neu-light: 0 0% 100%;
+  --neu-out:
+    8px 8px 22px hsl(var(--neu-dark) / 0.16),
+    -7px -7px 18px hsl(var(--neu-light) / 0.9);
+  --neu-out-sm:
+    5px 5px 13px hsl(var(--neu-dark) / 0.16),
+    -4px -4px 11px hsl(var(--neu-light) / 0.85);
+  --neu-in:
+    inset 5px 5px 12px hsl(var(--neu-dark) / 0.16),
+    inset -4px -4px 10px hsl(var(--neu-light) / 0.7);
+  --neu-press:
+    inset 4px 4px 9px hsl(var(--neu-dark) / 0.20),
+    inset -3px -3px 7px hsl(var(--neu-light) / 0.65);
+  /* Board recipe, scaled. Inner (buttons): white -off + #0D2750 +off.
+     Drop (dashboard panels): white -off + black +off. */
+  --neu-inner:
+    inset -9px -9px 18px hsl(var(--neu-light) / 0.6),
+    inset 9px 9px 18px hsl(var(--neu-dark) / 0.16);
+  --neu-inner-deep:
+    inset -6px -6px 13px hsl(var(--neu-light) / 0.55),
+    inset 7px 7px 15px hsl(var(--neu-dark) / 0.22);
+  --neu-drop:
+    -16px -16px 30px hsl(var(--neu-light) / 0.65),
+    16px 16px 30px hsl(0 0% 0% / 0.22);
+  --neu-drop-sm:
+    -8px -8px 16px hsl(var(--neu-light) / 0.6),
+    8px 8px 16px hsl(0 0% 0% / 0.2);
+}
+
+/* Ghost logo (top-left header). Soft drop in dark; neumorphic drop in light. */
+.gr-logo { box-shadow: 0 2px 10px -4px hsl(220 20% 2% / 0.28); }
+:root[data-theme='light'] .gr-logo { box-shadow: var(--neu-drop-sm); }
+
+/* ---------------------------------------------------------------------
+ * Feature 3 — light mode buttons were flat (only border). Give them the
+ * same sense of elevation dark mode has, using the neumorphic recipe so
+ * the soft-UI look reads on cream/grey surfaces.
+ * --------------------------------------------------------------------- */
+:root[data-theme='light'] .secondary-button,
+:root[data-theme='light'] .top-link {
+  box-shadow: var(--neu-drop-sm);
+}
+:root[data-theme='light'] .secondary-button:active:not(:disabled),
+:root[data-theme='light'] .top-link:active {
+  box-shadow: var(--neu-inner-deep);
+}
+:root[data-theme='light'] .primary-button {
+  box-shadow:
+    0 6px 22px hsl(30 100% 60% / 0.30),
+    var(--neu-drop-sm);
+}
+:root[data-theme='light'] .primary-button:active:not(:disabled) {
+  box-shadow: var(--neu-inner-deep);
+}
+/* shadcn <Button> (Landing CTAs etc.) — drop shadow in light mode. */
+:root[data-theme='light'] button.bg-primary,
+:root[data-theme='light'] button.bg-secondary,
+:root[data-theme='light'] button.bg-muted {
+  box-shadow: var(--neu-drop-sm);
+}
+:root[data-theme='light'] .panel,
+:root[data-theme='light'] .panel-tight {
+  box-shadow:
+    var(--neu-out),
+    0 0 50px hsl(30 100% 73% / 0.12),
+    0 2px 0 hsl(36 100% 99% / 0.9) inset;
+}
+
+/* =====================================================================
+ * WaterPod Sage palette — LIGHT mode only. Dark mode keeps the original
+ * sunset charcoal + orange base :root. Scoped to [data-theme='light']
+ * so it wins in light but never overrides the dark palette.
+ * ===================================================================== */
+:root[data-palette='waterpod'][data-theme='light'] {
+  /* White-pumpkin palette: warm ivory canvas, espresso ink, walnut primary,
+     taupe accent. (#22180B / #5F452D / #8B7A67 / #A69D92 / #BAB8B1) */
+  --background: 41 44% 92%; --foreground: 29 36% 27%;
+  --card: 42 50% 96%; --card-foreground: 29 36% 27%;
+  --muted: 40 28% 87%; --muted-foreground: 31 19% 36%;
+  --border: 38 13% 72%; --input: 38 13% 72%;
+  --ring: 29 36% 27%; --primary: 29 36% 27%; --primary-foreground: 42 50% 96%;
+  --accent: 31 17% 47%; --accent-foreground: 33 51% 9%;
+  --sky-300: 29 36% 27%; --gray-300: 31 17% 40%;
+  --shell: hsl(41 44% 92%); --obsidian: hsl(41 44% 92% / 0.94);
+  --panel: hsl(42 50% 97% / 0.55); --line: hsl(38 13% 60% / 0.4);
+  --text: hsl(29 36% 27%); --body-bg: hsl(41 44% 92%);
+  --chart-trust: 29 36% 27%; --trust-idle: 31 17% 47%;
+}
+
+/* =====================================================================
+ * Glassmorphism — frosted translucent surfaces so UI elements lift off
+ * the sage-grey background. Scoped to chrome surfaces (panels, chips,
+ * floating UI), not body copy. Sage-tinted edge highlight + soft depth.
+ * ===================================================================== */
+:root[data-theme='light'] .panel,
+:root[data-theme='light'] .panel-tight {
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+  backdrop-filter: blur(18px) saturate(150%);
+  border: 1px solid hsl(0 0% 100% / 0.55);
+  box-shadow:
+    var(--neu-drop),
+    inset 0 1px 0 hsl(0 0% 100% / 0.5);
+  background: linear-gradient(
+    150deg,
+    hsl(0 0% 100% / 0.62),
+    hsl(93 18% 92% / 0.42)
+  );
+}
+:root[data-theme='light'] .top-link,
+:root[data-theme='light'] .secondary-button {
+  -webkit-backdrop-filter: blur(12px) saturate(140%);
+  backdrop-filter: blur(12px) saturate(140%);
+  background: hsl(0 0% 100% / 0.35);
+  border: 1px solid hsl(0 0% 100% / 0.5);
+}
+:root[data-theme='light'] .gr-fab,
+:root[data-theme='light'] .gr-panel {
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  backdrop-filter: blur(20px) saturate(160%);
+  background: hsl(0 0% 99% / 0.62);
+  border: 1px solid hsl(0 0% 100% / 0.55);
+}
+:root[data-theme='light'] .route-fallback-inner {
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  backdrop-filter: blur(20px) saturate(160%);
+  background: hsl(0 0% 99% / 0.5);
+}
+@media (prefers-reduced-transparency: reduce) {
+  :root[data-theme='light'] .panel,
+  :root[data-theme='light'] .panel-tight,
+  :root[data-theme='light'] .top-link,
+  :root[data-theme='light'] .secondary-button,
+  :root[data-theme='light'] .gr-fab,
+  :root[data-theme='light'] .gr-panel,
+  :root[data-theme='light'] .route-fallback-inner {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+
+/* Light mode: all sidebar labels read in dark walnut (#5F452D), not the
+   lighter taupe muted tone. Scoped to the sidebar <aside> only. */
+:root[data-theme='light'] aside.bg-background\/92,
+:root[data-theme='light'] aside.bg-background\/92 .text-foreground,
+:root[data-theme='light'] aside.bg-background\/92 .text-muted-foreground,
+:root[data-theme='light'] aside.bg-background\/92 .text-foreground\/80 {
+  color: hsl(29 36% 27%);
+}
+
+/* =====================================================================
+ * Scroll-reveal — panels rise + fade as they enter the viewport.
+ * Pure CSS scroll-timeline, progressively enhanced: only runs where
+ * supported, only transform/opacity (no layout thrash), and disabled
+ * under reduced-motion. No JS, no markup change.
+ * ===================================================================== */
+@keyframes panel-rise {
+  from { opacity: 0; transform: translateY(16px) scale(0.99); }
+  to   { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .panel,
+    .panel-tight {
+      animation: panel-rise ease-out both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 22%;
+    }
+  }
+}
